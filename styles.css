@@ -15,6 +15,7 @@ body
       align-items: center;
       margin-bottom: 15px;
       padding: 8px;
+      width: 45vw;
       margin: 2px;
       border-radius: 8px;
       background-color: #e7e7e7;
@@ -32,4 +33,4 @@ body
       flex-direction: column;
     }
     .artist-name { font-weight: bold; font-size: 12px; font-family:"Montserrat";}
-    .genres-name { color: #555; font-size: 12px; }
+    .genres-name { color: #555; font-size: 10px; }
